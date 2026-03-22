@@ -1,0 +1,566 @@
+/* Cab Sharing Page - Unicolor design matching platform theme */
+
+.cab-page {
+    min-height: 100vh;
+    padding-bottom: 120px;
+}
+
+.cab-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 24px;
+}
+
+.cab-header .title-display {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+.cab-header .back-btn,
+.cab-header .search-btn {
+    background: none;
+    border: none;
+    color: var(--text-secondary);
+    cursor: pointer;
+    padding: 8px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.15s ease;
+}
+
+.cab-header .back-btn:hover,
+.cab-header .search-btn:hover {
+    background: var(--bg-surface-hover);
+}
+
+/* Location Filters - Matches category-filter from Delivery */
+.location-filters {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 16px;
+    overflow-x: auto;
+    padding-bottom: 4px;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.location-filters::-webkit-scrollbar {
+    display: none;
+}
+
+.filter-chip {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 14px;
+    background: var(--bg-surface);
+    border: 1px solid transparent;
+    border-radius: 10px;
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    white-space: nowrap;
+}
+
+.filter-chip:hover {
+    background: var(--bg-surface-hover);
+}
+
+.filter-chip.active {
+    background: var(--color-primary-dim);
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+}
+
+/* Create Button - Matches platform dashed style */
+.create-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 16px;
+    background: transparent;
+    border: 1px dashed var(--text-tertiary);
+    border-radius: var(--radius-card);
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.15s ease;
+}
+
+.create-btn:hover {
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+    border-style: solid;
+}
+
+/* Loading & Empty */
+.loading-state {
+    text-align: center;
+    color: var(--text-tertiary);
+    padding: 40px;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 48px 20px;
+    color: var(--text-tertiary);
+    background: var(--bg-surface);
+    border: var(--border-subtle);
+    border-radius: var(--radius-card);
+}
+
+.empty-state svg {
+    margin-bottom: 12px;
+    opacity: 0.5;
+}
+
+.empty-state h3 {
+    margin: 12px 0 4px;
+    color: var(--text-secondary);
+}
+
+.empty-state p {
+    margin: 0;
+}
+
+/* Rides List */
+.rides-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Ride Card - Matches request-card from PartnerFinder/Delivery */
+.ride-card {
+    background: var(--bg-surface);
+    border: var(--border-subtle);
+    border-radius: var(--radius-card);
+    padding: 16px;
+}
+
+.ride-card.own {
+    border-color: var(--color-primary);
+    border-style: dashed;
+}
+
+/* Ride Header */
+.ride-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 12px;
+}
+
+.creator-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+}
+
+.creator-info .avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: var(--bg-surface-hover);
+    border: var(--border-subtle);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    color: var(--text-tertiary);
+    flex-shrink: 0;
+}
+
+.creator-info .avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.creator-details {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+}
+
+.creator-details .name {
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: var(--text-primary);
+}
+
+.creator-details .meta {
+    font-size: 0.8rem;
+    color: var(--text-tertiary);
+}
+
+.friend-btn {
+    padding: 6px;
+    background: transparent;
+    border: 1px solid var(--text-tertiary);
+    border-radius: 6px;
+    color: var(--text-tertiary);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.15s ease;
+}
+
+.friend-btn:hover:not(:disabled) {
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+}
+
+.friend-btn.pending {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Route */
+.ride-route {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 12px;
+    background: var(--bg-surface-hover);
+    border-radius: 8px;
+    margin-bottom: 10px;
+    font-size: 0.85rem;
+}
+
+.ride-route .location {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: var(--text-primary);
+}
+
+.ride-route .location.source svg {
+    color: var(--color-primary);
+}
+
+.ride-route .location.destination svg {
+    color: var(--color-primary);
+}
+
+.ride-route .arrow {
+    color: var(--text-tertiary);
+    flex-shrink: 0;
+}
+
+/* Time */
+.ride-time {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 0.8rem;
+    color: var(--text-tertiary);
+    margin-bottom: 8px;
+}
+
+/* Notes */
+.ride-notes {
+    margin: 0 0 12px 0;
+    padding: 10px 12px;
+    background: var(--bg-surface-hover);
+    border-radius: 8px;
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    line-height: 1.4;
+}
+
+/* Footer */
+.ride-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 12px;
+    border-top: var(--border-subtle);
+}
+
+.ride-stats {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.ride-stats .stat {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+}
+
+.ride-stats .stat.cost {
+    font-weight: 600;
+    color: var(--color-primary);
+}
+
+.ride-actions {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+}
+
+/* Action Buttons - Match platform styles */
+.btn-join {
+    padding: 7px 14px;
+    background: var(--color-primary);
+    border: none;
+    border-radius: 6px;
+    color: var(--text-on-primary);
+    font-size: 0.8rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.15s ease;
+}
+
+.btn-join:hover {
+    opacity: 0.9;
+}
+
+.btn-leave {
+    padding: 7px 12px;
+    background: transparent;
+    border: 1px solid var(--color-danger);
+    border-radius: 6px;
+    color: var(--color-danger);
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: all 0.15s ease;
+}
+
+.btn-leave:hover {
+    background: rgba(239, 68, 68, 0.1);
+}
+
+.btn-chat {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 7px 12px;
+    background: transparent;
+    border: 1px solid var(--color-primary);
+    border-radius: 6px;
+    color: var(--color-primary);
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: all 0.15s ease;
+}
+
+.btn-chat:hover {
+    background: var(--color-primary-dim);
+}
+
+.btn-cancel {
+    padding: 6px;
+    background: transparent;
+    border: 1px solid var(--text-tertiary);
+    border-radius: 6px;
+    color: var(--text-tertiary);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.15s ease;
+}
+
+.btn-cancel:hover {
+    border-color: var(--color-danger);
+    color: var(--color-danger);
+}
+
+.full-badge {
+    padding: 7px 12px;
+    background: var(--bg-surface-hover);
+    border-radius: 6px;
+    font-size: 0.8rem;
+    color: var(--text-tertiary);
+}
+
+/* Modal - Match platform modal styles */
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    padding: 20px;
+}
+
+.modal-content {
+    width: 100%;
+    max-width: 420px;
+    max-height: 90vh;
+    overflow-y: auto;
+    background: var(--bg-surface);
+    border: var(--border-subtle);
+    border-radius: 16px;
+    padding: 20px;
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.modal-header h2 {
+    margin: 0;
+    font-size: 1.1rem;
+    color: var(--text-primary);
+}
+
+.modal-header .close-btn {
+    background: none;
+    border: none;
+    color: var(--text-tertiary);
+    cursor: pointer;
+    padding: 2px;
+}
+
+/* Form - Match platform form styles */
+.create-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.form-group label {
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+}
+
+.form-group select,
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    background: var(--bg-surface-hover);
+    border: var(--border-subtle);
+    border-radius: 8px;
+    color: var(--text-primary);
+    font-size: 0.85rem;
+    font-family: inherit;
+    outline: none;
+    transition: all 0.15s ease;
+}
+
+.form-group select:focus,
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: var(--color-primary);
+}
+
+.form-group textarea {
+    resize: none;
+}
+
+.form-group textarea::placeholder,
+.form-group input::placeholder {
+    color: var(--text-tertiary);
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.submit-btn {
+    margin-top: 4px;
+    padding: 14px;
+    background: var(--color-primary);
+    border: none;
+    border-radius: 10px;
+    color: var(--text-on-primary);
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.15s ease;
+}
+
+.submit-btn:hover:not(:disabled) {
+    opacity: 0.9;
+}
+
+.submit-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Animation */
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.animate-spin {
+    animation: spin 1s linear infinite;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+    .location-filters {
+        gap: 6px;
+    }
+
+    .filter-chip {
+        padding: 8px 10px;
+        font-size: 0.75rem;
+    }
+
+    .ride-route {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+    }
+
+    .ride-route .arrow {
+        transform: rotate(90deg);
+        margin-left: 18px;
+    }
+
+    .ride-footer {
+        flex-direction: column;
+        gap: 10px;
+        align-items: stretch;
+    }
+
+    .ride-stats {
+        justify-content: space-between;
+    }
+
+    .ride-actions {
+        justify-content: flex-end;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+}

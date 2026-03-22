@@ -1,0 +1,142 @@
+/* Auth Layout */
+.auth-container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+    background: var(--bg-body);
+    padding: 40px 24px;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 400px;
+}
+
+.auth-card .bento-card {
+    padding: 32px 24px;
+}
+
+/* Form Elements */
+.input-group {
+    margin-bottom: 16px;
+    position: relative;
+}
+
+.auth-input {
+    width: 100%;
+    padding: 12px 16px;
+    background: transparent;
+    border: var(--border-subtle);
+    border-radius: 8px;
+    color: var(--text-primary);
+    font-size: 0.95rem;
+    transition: border-color 0.2s ease;
+    outline: none;
+}
+
+.auth-input:focus {
+    border-color: var(--color-primary);
+}
+
+.auth-input::placeholder {
+    color: var(--text-tertiary);
+}
+
+.auth-input option {
+    background: var(--bg-surface);
+    color: var(--text-primary);
+}
+
+/* Buttons */
+.btn-secondary {
+    flex: 1;
+    padding: 12px 16px;
+    background: transparent;
+    color: var(--text-primary);
+    font-weight: 500;
+    font-size: 0.9rem;
+    border-radius: 8px;
+    border: var(--border-subtle);
+    cursor: pointer;
+    transition: background 0.2s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+}
+
+.btn-secondary:hover {
+    background: var(--bg-surface-hover);
+}
+
+/* Microsoft Button */
+.microsoft-btn {
+    width: 100%;
+    padding: 12px 16px;
+    background: var(--bg-surface);
+    border: var(--border-subtle);
+    color: var(--text-primary);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 0.9rem;
+    position: relative;
+    transition: background 0.2s ease;
+}
+
+.microsoft-btn:hover {
+    background: var(--bg-surface-hover);
+}
+
+/* Recommended Tag */
+.recommended-tag {
+    position: absolute;
+    top: -8px;
+    right: 12px;
+    background: var(--color-primary);
+    color: var(--text-on-primary);
+    font-size: 0.65rem;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+}
+
+/* Divider */
+.divider {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--text-tertiary);
+    font-size: 0.75rem;
+    margin: 20px 0;
+}
+
+.divider-line {
+    height: 1px;
+    flex: 1;
+    background: var(--border-subtle);
+    border: none;
+}
+
+/* Spinner */
+.animate-spin {
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}

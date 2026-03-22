@@ -1,0 +1,75 @@
+:root {
+  /* 
+    DESIGN SYSTEM 3.0: Clean & Structured
+    Shared Layout Variables
+  */
+  --nav-height: 64px;
+  --radius-card: 12px;
+  --radius-btn: 8px;
+  --ease-out: cubic-bezier(0.215, 0.61, 0.355, 1);
+}
+
+[data-theme="dark"] {
+  /* Theme: Deep Matte Dark */
+  --bg-body: #000000;
+  --bg-surface: #121212;
+  --bg-surface-hover: #1e1e1e;
+
+  /* Text */
+  --text-primary: #ededed;
+  --text-secondary: #a1a1aa;
+  --text-tertiary: #52525b;
+
+  /* Accents */
+  --color-primary: #2dd4bf;
+  /* Teal-400 */
+  --color-primary-dim: rgba(45, 212, 191, 0.1);
+  --text-on-primary: #000000;
+  --color-danger: #ef4444;
+
+  /* Borders */
+  --border-subtle: 1px solid #27272a;
+  --border-focus: 1px solid #52525b;
+
+  /* Glass/Liquid - Minimal, clean transparency */
+  --glass-bg: rgba(255, 255, 255, 0.03);
+  --glass-bg-hover: rgba(255, 255, 255, 0.06);
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --glass-highlight: rgba(255, 255, 255, 0.15);
+  --glass-blur: blur(0px);
+}
+
+[data-theme="light"] {
+  /* Theme: Minimalist Light */
+  --bg-body: #ffffff;
+  --bg-surface: #f4f4f5;
+  /* Zinc-100 */
+  --bg-surface-hover: #e4e4e7;
+  /* Zinc-200 */
+
+  /* Text */
+  --text-primary: #18181b;
+  /* Zinc-950 */
+  --text-secondary: #71717a;
+  /* Zinc-500 */
+  --text-tertiary: #a1a1aa;
+  /* Zinc-400 */
+
+  /* Accents */
+  --color-primary: #0d9488;
+  /* Teal-600 */
+  --color-primary-dim: rgba(13, 148, 136, 0.1);
+  --text-on-primary: #ffffff;
+  --color-danger: #dc2626;
+
+  /* Borders */
+  --border-subtle: 1px solid #e4e4e7;
+  --border-focus: 1px solid #d4d4d8;
+
+  /* Glass/Liquid - Minimal, clean transparency */
+  --glass-bg: rgba(0, 0, 0, 0.02);
+  --glass-bg-hover: rgba(0, 0, 0, 0.04);
+  --glass-border: rgba(0, 0, 0, 0.08);
+  --glass-highlight: rgba(0, 0, 0, 0.12);
+  --glass-blur: blur(0px);
+}

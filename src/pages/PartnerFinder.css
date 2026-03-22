@@ -1,0 +1,622 @@
+/* Partner Finder - Clean minimal styling, no frosted glass */
+
+.partner-page {
+    min-height: 100vh;
+    padding-bottom: 120px;
+}
+
+.partner-header {
+    margin-bottom: 24px;
+}
+
+.partner-header .title-display {
+    margin-bottom: 16px;
+}
+
+/* Activity Filter */
+.activity-filter {
+    background: var(--bg-surface);
+    border: var(--border-subtle);
+    border-radius: var(--radius-card);
+    padding: 14px;
+    margin-bottom: 16px;
+}
+
+.activity-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 6px;
+}
+
+.activity-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 12px 4px;
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    color: var(--text-secondary);
+    cursor: pointer;
+    transition: all 0.15s ease;
+    font-size: 0.65rem;
+}
+
+.activity-btn svg {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+}
+
+.activity-btn:hover {
+    background: var(--bg-surface-hover);
+}
+
+.activity-btn.active {
+    background: var(--color-primary-dim);
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+}
+
+/* Create Button */
+.create-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 16px;
+    background: transparent;
+    border: 1px dashed var(--text-tertiary);
+    border-radius: var(--radius-card);
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.15s ease;
+}
+
+.create-btn:hover {
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+    border-style: solid;
+}
+
+/* Loading & Empty */
+.loading-text {
+    text-align: center;
+    color: var(--text-tertiary);
+    padding: 40px;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 48px 20px;
+    color: var(--text-tertiary);
+    background: var(--bg-surface);
+    border: var(--border-subtle);
+    border-radius: var(--radius-card);
+}
+
+.empty-state h3 {
+    margin: 12px 0 4px;
+    color: var(--text-secondary);
+}
+
+.empty-state p {
+    margin: 0;
+}
+
+/* Requests List */
+.requests-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Request Card */
+.request-card {
+    background: var(--bg-surface);
+    border: var(--border-subtle);
+    border-radius: var(--radius-card);
+    padding: 16px;
+}
+
+.request-card.own {
+    border-color: var(--color-primary);
+    border-style: dashed;
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 10px;
+}
+
+.user-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: var(--bg-surface-hover);
+    border: var(--border-subtle);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    color: var(--text-tertiary);
+    flex-shrink: 0;
+}
+
+.avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.user-info {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+}
+
+.user-info .name {
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: var(--text-primary);
+}
+
+.user-info .meta {
+    font-size: 0.8rem;
+    color: var(--text-tertiary);
+}
+
+.activity-tag {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 5px 10px;
+    background: var(--bg-surface-hover);
+    border-radius: 6px;
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+}
+
+.activity-tag svg {
+    width: 14px;
+    height: 14px;
+}
+
+.note {
+    margin: 0 0 10px 0;
+    padding: 10px 12px;
+    background: var(--bg-surface-hover);
+    border-radius: 8px;
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    line-height: 1.4;
+}
+
+.card-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.time {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 0.8rem;
+    color: var(--text-tertiary);
+}
+
+.actions {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+}
+
+.btn-chat {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 7px 12px;
+    background: transparent;
+    border: 1px solid var(--color-primary);
+    border-radius: 6px;
+    color: var(--color-primary);
+    font-size: 0.8rem;
+    cursor: pointer;
+}
+
+.btn-chat:hover {
+    background: var(--color-primary-dim);
+}
+
+.btn-primary-sm {
+    padding: 7px 14px;
+    background: var(--color-primary);
+    border: none;
+    border-radius: 6px;
+    color: var(--text-on-primary);
+    font-size: 0.8rem;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.btn-icon {
+    padding: 6px;
+    background: transparent;
+    border: 1px solid var(--text-tertiary);
+    border-radius: 6px;
+    color: var(--text-tertiary);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-icon.danger:hover {
+    border-color: var(--color-danger);
+    color: var(--color-danger);
+}
+
+.taken {
+    padding: 7px 12px;
+    background: var(--bg-surface-hover);
+    border-radius: 6px;
+    font-size: 0.8rem;
+    color: var(--text-tertiary);
+}
+
+/* Modal */
+.modal-bg {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    padding: 20px;
+}
+
+.modal {
+    width: 100%;
+    max-width: 420px;
+    max-height: 90vh;
+    overflow-y: auto;
+    background: var(--bg-surface);
+    border: var(--border-subtle);
+    border-radius: 16px;
+    padding: 20px;
+}
+
+.modal-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.modal-head h3 {
+    margin: 0;
+    font-size: 1.1rem;
+    color: var(--text-primary);
+}
+
+.modal-head button {
+    background: none;
+    border: none;
+    color: var(--text-tertiary);
+    cursor: pointer;
+    padding: 2px;
+}
+
+.modal form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.modal label {
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+    margin-bottom: -6px;
+}
+
+/* Activity Selector - Liquid Glass Second Layer */
+.activity-select {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4px;
+    background: var(--bg-surface-hover);
+    border: var(--border-subtle);
+    border-radius: 12px;
+    padding: 10px;
+    max-height: 180px;
+    overflow-y: auto;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+.activity-select button {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px;
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    cursor: pointer;
+    text-align: left;
+}
+
+.activity-select button svg {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+}
+
+.activity-select button:hover {
+    background: var(--bg-surface);
+}
+
+.activity-select button.sel {
+    background: var(--bg-surface);
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+}
+
+/* Date/Time Row */
+.dt-row {
+    display: flex;
+    gap: 10px;
+}
+
+.dt-btn {
+    flex: 1;
+    padding: 12px;
+    background: var(--bg-surface-hover);
+    border: var(--border-subtle);
+    border-radius: 8px;
+    color: var(--text-primary);
+    font-size: 0.85rem;
+    cursor: pointer;
+    text-align: center;
+}
+
+.dt-btn:hover {
+    border-color: var(--text-tertiary);
+}
+
+/* Calendar - Liquid Glass */
+.calendar {
+    background: var(--bg-surface-hover);
+    border: var(--border-subtle);
+    border-radius: 12px;
+    padding: 14px;
+    margin-top: 10px;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+.cal-head {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 10px;
+}
+
+.cal-head select {
+    flex: 1;
+    padding: 6px 8px;
+    background: var(--bg-surface);
+    border: var(--border-subtle);
+    border-radius: 6px;
+    color: var(--text-primary);
+    font-size: 0.8rem;
+    cursor: pointer;
+}
+
+.cal-head button {
+    padding: 4px 8px;
+    background: none;
+    border: none;
+    color: var(--text-tertiary);
+    cursor: pointer;
+}
+
+.cal-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 3px;
+}
+
+.cal-hdr {
+    text-align: center;
+    font-size: 0.65rem;
+    font-weight: 600;
+    color: var(--text-tertiary);
+    padding: 4px;
+}
+
+.cal-day {
+    aspect-ratio: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: none;
+    border: none;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    color: var(--text-primary);
+    cursor: pointer;
+}
+
+.cal-day:hover:not(:disabled):not(.empty) {
+    background: var(--bg-surface);
+}
+
+.cal-day.empty {
+    cursor: default;
+}
+
+.cal-day.past {
+    opacity: 0.3;
+    cursor: not-allowed;
+}
+
+.cal-day.today {
+    border: 1px solid var(--color-primary);
+}
+
+.cal-day.sel {
+    background: var(--color-primary);
+    color: var(--text-on-primary);
+}
+
+/* Time Picker - Liquid Glass */
+.time-picker {
+    background: var(--bg-surface-hover);
+    border: var(--border-subtle);
+    border-radius: 12px;
+    padding: 14px;
+    margin-top: 10px;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+.time-cols {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.time-col {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.time-col>span {
+    font-size: 0.7rem;
+    color: var(--text-tertiary);
+    text-align: center;
+}
+
+.time-opts {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    max-height: 120px;
+    overflow-y: auto;
+}
+
+.time-opts button {
+    padding: 8px;
+    background: transparent;
+    border: none;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    cursor: pointer;
+    text-align: center;
+}
+
+.time-opts button:hover {
+    background: var(--bg-surface);
+}
+
+.time-opts button.sel {
+    background: var(--color-primary);
+    color: var(--text-on-primary);
+}
+
+.time-done {
+    width: 100%;
+    padding: 10px;
+    background: var(--bg-surface);
+    border: var(--border-subtle);
+    border-radius: 8px;
+    color: var(--text-primary);
+    font-size: 0.85rem;
+    cursor: pointer;
+}
+
+/* Note input */
+.modal textarea {
+    padding: 12px;
+    background: var(--bg-surface-hover);
+    border: var(--border-subtle);
+    border-radius: 8px;
+    color: var(--text-primary);
+    font-size: 0.85rem;
+    font-family: inherit;
+    resize: none;
+}
+
+.modal textarea:focus {
+    outline: none;
+    border-color: var(--text-tertiary);
+}
+
+.modal textarea::placeholder {
+    color: var(--text-tertiary);
+}
+
+.char {
+    font-size: 0.7rem;
+    color: var(--text-tertiary);
+    text-align: right;
+    margin-top: -8px;
+}
+
+.submit-btn {
+    margin-top: 4px;
+    padding: 14px;
+    background: var(--color-primary);
+    border: none;
+    border-radius: 10px;
+    color: var(--text-on-primary);
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.submit-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .activity-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+@media (max-width: 400px) {
+    .activity-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .activity-btn {
+        padding: 10px 2px;
+        font-size: 0.6rem;
+    }
+
+    .activity-btn svg {
+        width: 18px;
+        height: 18px;
+    }
+}

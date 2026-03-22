@@ -1,0 +1,413 @@
+/* Senior-Junior Connect Page */
+
+.connect-page {
+    min-height: 100vh;
+    padding-bottom: 120px;
+}
+
+/* Role Filter Chips */
+.role-filter {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.role-btn {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 16px;
+    background: var(--bg-surface);
+    border: 1px solid transparent;
+    border-radius: 20px;
+    color: var(--text-secondary);
+    font-size: 0.82rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    white-space: nowrap;
+}
+
+.role-btn:hover {
+    background: var(--bg-surface-hover, var(--bg-surface));
+    color: var(--text-primary);
+}
+
+.role-btn.active {
+    background: var(--color-primary, #111);
+    color: #fff;
+    border-color: transparent;
+}
+
+/* Category Filter */
+.category-filter {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 16px;
+    overflow-x: auto;
+    padding-bottom: 4px;
+    scrollbar-width: none;
+}
+
+.category-filter::-webkit-scrollbar {
+    display: none;
+}
+
+.category-btn {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 14px;
+    background: var(--bg-surface);
+    border: 1px solid transparent;
+    border-radius: 10px;
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    white-space: nowrap;
+}
+
+.category-btn:hover {
+    color: var(--text-primary);
+}
+
+.category-btn.active {
+    background: var(--color-primary, #111);
+    color: #fff;
+}
+
+/* Connect Cards */
+.connect-card {
+    background: var(--bg-surface);
+    border-radius: 16px;
+    padding: 16px;
+    margin-bottom: 12px;
+    border: 1px solid var(--border-subtle, rgba(0,0,0,0.08));
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.connect-card:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.connect-card-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+
+.connect-avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    object-fit: cover;
+    background: var(--bg-surface-hover, #eee);
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.connect-user-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.connect-user-name {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 2px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.connect-user-meta {
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+}
+
+.role-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 0.72rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    flex-shrink: 0;
+}
+
+.role-badge.senior {
+    background: rgba(99, 102, 241, 0.12);
+    color: #6366f1;
+}
+
+.role-badge.junior {
+    background: rgba(16, 185, 129, 0.12);
+    color: #10b981;
+}
+
+.connect-category-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 3px 10px;
+    background: var(--bg-surface-hover, rgba(0,0,0,0.06));
+    border-radius: 8px;
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+    margin-bottom: 8px;
+}
+
+.connect-description {
+    font-size: 0.88rem;
+    color: var(--text-primary);
+    line-height: 1.5;
+    margin-bottom: 10px;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.connect-card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.connect-availability {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 0.75rem;
+    color: var(--text-tertiary, var(--text-secondary));
+}
+
+.connect-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.connect-action-btn {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 7px 14px;
+    border-radius: 10px;
+    border: none;
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.15s ease;
+}
+
+.connect-action-btn.primary {
+    background: var(--color-primary, #111);
+    color: #fff;
+}
+
+.connect-action-btn.secondary {
+    background: var(--bg-surface-hover, rgba(0,0,0,0.06));
+    color: var(--text-secondary);
+    border: 1px solid var(--border-subtle, rgba(0,0,0,0.08));
+}
+
+.connect-action-btn:hover {
+    opacity: 0.85;
+    transform: scale(0.98);
+}
+
+/* Create Modal */
+.connect-modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 2000;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding: 0;
+}
+
+.connect-modal {
+    background: var(--bg-body, #fff);
+    border-radius: 24px 24px 0 0;
+    padding: 24px 20px 40px;
+    width: 100%;
+    max-width: 600px;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.connect-modal-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.connect-form-label {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    margin-bottom: 6px;
+    display: block;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.connect-form-group {
+    margin-bottom: 16px;
+}
+
+.connect-role-select {
+    display: flex;
+    gap: 10px;
+}
+
+.connect-role-option {
+    flex: 1;
+    padding: 12px;
+    border-radius: 12px;
+    border: 2px solid transparent;
+    background: var(--bg-surface);
+    cursor: pointer;
+    text-align: center;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    transition: all 0.15s ease;
+}
+
+.connect-role-option.selected.senior {
+    border-color: #6366f1;
+    color: #6366f1;
+    background: rgba(99, 102, 241, 0.08);
+}
+
+.connect-role-option.selected.junior {
+    border-color: #10b981;
+    color: #10b981;
+    background: rgba(16, 185, 129, 0.08);
+}
+
+.connect-categories-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.connect-category-option {
+    padding: 8px 14px;
+    border-radius: 10px;
+    border: 1px solid transparent;
+    background: var(--bg-surface);
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    cursor: pointer;
+    transition: all 0.15s ease;
+}
+
+.connect-category-option.selected {
+    background: var(--color-primary, #111);
+    color: #fff;
+}
+
+.connect-textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 12px;
+    border: 1px solid var(--border-subtle, rgba(0,0,0,0.12));
+    background: var(--bg-surface);
+    color: var(--text-primary);
+    font-size: 0.88rem;
+    line-height: 1.5;
+    resize: none;
+    font-family: inherit;
+    box-sizing: border-box;
+    outline: none;
+    transition: border-color 0.15s ease;
+}
+
+.connect-textarea:focus {
+    border-color: var(--color-primary, #111);
+}
+
+.connect-input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 12px;
+    border: 1px solid var(--border-subtle, rgba(0,0,0,0.12));
+    background: var(--bg-surface);
+    color: var(--text-primary);
+    font-size: 0.88rem;
+    font-family: inherit;
+    box-sizing: border-box;
+    outline: none;
+    transition: border-color 0.15s ease;
+}
+
+.connect-input:focus {
+    border-color: var(--color-primary, #111);
+}
+
+.connect-submit-btn {
+    width: 100%;
+    padding: 14px;
+    border-radius: 14px;
+    border: none;
+    background: var(--color-primary, #111);
+    color: #fff;
+    font-size: 0.95rem;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 8px;
+    transition: opacity 0.15s ease;
+}
+
+.connect-submit-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Empty State */
+.connect-empty {
+    text-align: center;
+    padding: 60px 20px;
+    color: var(--text-tertiary, var(--text-secondary));
+}
+
+/* FAB */
+.connect-fab {
+    position: fixed;
+    bottom: 100px;
+    right: 24px;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: var(--color-primary, #111);
+    color: #fff;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+    z-index: 100;
+    transition: transform 0.15s ease;
+}
+
+.connect-fab:hover {
+    transform: scale(1.08);
+}

@@ -1,0 +1,155 @@
+@import './variables.css';
+
+* {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+}
+
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-body);
+    color: var(--text-primary);
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    margin: 0;
+}
+
+/* Utilities */
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 24px;
+    padding-bottom: 100px;
+    /* Space for bottom nav on mobile */
+}
+
+/* Responsive Utilities */
+/* Responsive Utilities */
+/* 
+   By default (Mobile-first):
+   - .desktop-only is hidden.
+   - .mobile-only renders typically (inherit).
+*/
+.desktop-only {
+    display: none !important;
+}
+
+/* New responsive main content layout */
+.main-layout-content {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    margin-left: 0;
+    margin-right: 0;
+    width: 100%;
+}
+
+@media (min-width: 1024px) {
+    .container {
+        max-width: 700px;
+        margin: 0 auto;
+        padding-bottom: 24px;
+    }
+
+    .desktop-only {
+        /* Revert to default display, or force likely intended display if needed. 
+           But usually better to let the element decide. 
+           However, to un-hide, we often need a value. 
+           'flex' is safe for our Sidebar/RightRail usage. 
+        */
+        display: flex !important;
+    }
+
+    .mobile-only {
+        display: none !important;
+    }
+
+    /* Apply fixed layout margins only on desktop */
+    .main-layout-content {
+        margin-left: 266px;
+        /* 260px Sidebar + 6px Gap */
+        margin-right: 326px;
+        /* 320px Rail + 6px Gap */
+        width: auto;
+    }
+}
+
+/* Bento Card Style */
+.bento-card {
+    background: var(--bg-surface);
+    border: var(--border-subtle);
+    border-radius: var(--radius-card);
+    padding: 20px;
+    margin-bottom: 16px;
+    transition: background 0.2s ease;
+}
+
+.bento-card:active {
+    background: var(--bg-surface-hover);
+}
+
+/* Clean Button */
+.btn-primary {
+    background: var(--color-primary);
+    color: #000;
+    border: none;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    padding: 14px 24px;
+    border-radius: var(--radius-btn);
+    font-size: 0.95rem;
+    width: 100%;
+    cursor: pointer;
+    transition: opacity 0.2s;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.btn-primary:active {
+    opacity: 0.9;
+}
+
+.btn-ghost {
+    background: transparent;
+    border: var(--border-subtle);
+    color: var(--text-primary);
+    padding: 12px 24px;
+    border-radius: var(--radius-btn);
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-ghost:hover {
+    background: var(--bg-surface-hover);
+}
+
+.section-label {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-secondary);
+    font-weight: 600;
+    margin-bottom: 12px;
+    display: block;
+}
+
+.title-display {
+    font-size: 1.75rem;
+    color: var(--text-primary);
+    margin-bottom: 0.25rem;
+}
